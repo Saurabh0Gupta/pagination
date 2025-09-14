@@ -1,0 +1,15 @@
+<div>
+    <nav class="flex items-center justify-center space-x-2 mt-4">
+        <button (click)="previousButton()" [disabled]="pageNumber === 1"
+            class="px-3 py-1 bg-gray-200 text-gray-700 rounded hover:bg-gray-300 disabled:opacity-50">
+            Previous
+        </button>
+        <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded">
+            Page {{pageNumber}} of {{totalPages}}
+        </span>
+        <button (click)="nextButton()" [disabled]="pageNumber === totalPages"
+            class="px-3 py-1 bg-gray-200 text-gray-700 rounded hover:bg-gray-300 disabled:opacity-50">
+            Next
+        </button>
+    </nav>
+</div>
